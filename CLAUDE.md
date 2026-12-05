@@ -2,6 +2,17 @@
 
 This file provides guidance to Claude Code when working with this repository.
 
+## Shared standards (read first)
+
+@../exploring_standards/core.md
+@../exploring_standards/sites/python.md
+
+These imports load the estate standards from the private `exploring_standards`
+repo, cloned beside this one. If they didn't load (not cloned on this machine),
+run `gh repo clone bradpenney/exploring_standards ../exploring_standards` before
+writing anything. The standards win over older wording in this file; `core.md`
+says which detail file to read for each kind of work (figures: `figures.md`).
+
 ## Core Philosophy: Task-First, Not Concept-First
 
 **This is the most important thing to understand about this site.**
@@ -14,30 +25,10 @@ Python concepts appear in service of solving a specific problem. The reader arri
 
 ---
 
-## Target Persona
+## Audience
 
-**Who they are:** Platform engineer, SRE, or DevOps engineer who works in production environments.
-
-**What they already know:**
-- Bash scripting — they know what a loop is, what an exit code means, why you don't run as root
-- Linux command line — comfortable in a terminal
-- Their infrastructure — Kubernetes, cloud providers, deployment pipelines
-
-**What they don't have yet:** Python that's useful in their actual work. Not tutorial Python — production automation Python.
-
-**What they are NOT:**
-- Programming beginners who need basic concepts explained
-- CS students learning Python for the first time
-- Developers who write application code (this is infrastructure automation)
-
-**Opening pattern:** Start with THEIR situation — a specific task they face at work — then introduce Python as the right tool for it.
-
-- ❌ Wrong: "Strings are sequences of characters..."
-- ✅ Right: "You're deploying and need to know when the API comes back up. Here's why a Python poller beats a bash curl loop."
-
-**⚠️ Watch the formula, not just the topic (2026-07-28):** even present-tense "you're doing X right now" still bets on the reader's specific situation. Where it doesn't cost the vividness, prefer the practice framed as a fact of the work: "Knowing when an API comes back up after a deploy is a recurring need — a Python poller beats a bash curl loop for it." Not a hard rule against second person (Day One's task-first framing depends on it), just a check against asserting a biography the reader may not share.
-
----
+This site's audience personas live in the private standards repo
+(`sites/python.md`, imported above). This repo is public: don't restate them here.
 
 ## Site Structure
 
@@ -65,19 +56,6 @@ Professional-grade Python: argparse, logging, testing, things your team can actu
 ### 🎯 Mastery (Mastery tier — eventually paywalled)
 
 Production Python: packaging, FastAPI, async, Kubernetes client. Professionals with training budgets.
-
----
-
-## Tone by Tier
-
-| Tier | Tone | What to assume |
-|------|------|----------------|
-| Day One | Mentorship, practical | They know bash; they don't know Python |
-| Essentials | Peer-to-peer | They can write Python scripts; want to write better ones |
-| Efficiency | Colleague-to-colleague | Working professional; no hand-holding |
-| Mastery | Expert-to-expert | Senior engineer; deep production context |
-
-**Tone shifts at Essentials** — drop the guiding hand, treat them as peers.
 
 ---
 
