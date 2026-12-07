@@ -193,25 +193,10 @@ Bash can produce this output. Python lets you sort it, flag the worst offenders,
 
 The sequential version waits for each server before moving to the next. For 15 servers that's fine. For 150, it's slow. Python's `concurrent.futures` runs checks in parallel without requiring you to manage threads yourself:
 
-```mermaid
-flowchart TD
-    A([check_fleet starts]) --> B[Submit all servers<br/>to thread pool]
-    B --> C[app-01]
-    B --> D[app-02]
-    B --> E[app-03]
-    C -->|✓ passed| F[Collect results<br/>as they complete]
-    D -->|✓ passed| F
-    E -->|✗ failed| F
-    F --> G([Print summary])
-
-    style A fill:#1a202c,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style B fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style C fill:#2f855a,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style D fill:#2f855a,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style E fill:#c53030,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style F fill:#4a5568,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style G fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-```
+<figure markdown>
+![Checking three servers, app-01, app-02 and app-03, with illustrative timings. Sequentially, each check waits for the one before, and the total is the sum. With a ThreadPoolExecutor of max_workers=10, all three run at once and the fleet finishes when the slowest server does: app-02 passes and is collected first, app-01 passes second, and app-03 fails third. as_completed() hands results back in finishing order, then the summary prints.](../images/run_everywhere/thread_pool.svg){ width="900" }
+<figcaption>Overlapping the waiting is the whole win; the timings are illustrative.</figcaption>
+</figure>
 
 ```python title="Parallel fleet check" linenums="1"
 from concurrent.futures import ThreadPoolExecutor, as_completed

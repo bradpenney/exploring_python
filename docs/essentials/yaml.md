@@ -125,15 +125,10 @@ The comment is lost. Key ordering may also change.
 
 **For scripts that modify files humans also edit**, this is a problem. The choice between the two libraries below comes down to one question:
 
-```mermaid
-graph TD
-    Q{"Do humans edit<br/>this file too?"} -->|yes| Ruamel["ruamel.yaml<br/>preserves comments"]
-    Q -->|no| PyYAML["PyYAML<br/>simpler, loses comments"]
-
-    style Q fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style Ruamel fill:#2f855a,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style PyYAML fill:#2f855a,stroke:#cbd5e0,stroke-width:2px,color:#fff
-```
+<figure markdown>
+![Choosing a YAML library. Do humans edit this file too? Yes: ruamel.yaml, which round-trips the file with comments and order preserved. No: PyYAML, which is simpler but loses comments when it writes.](../images/yaml/choose_library.svg){ width="900" }
+<figcaption>Pick by who else touches the file.</figcaption>
+</figure>
 
 === "ruamel.yaml (preserves comments)"
 

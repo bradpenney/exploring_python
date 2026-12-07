@@ -38,28 +38,10 @@ Python lets you keep running the exact same shell commands while giving you real
 
 The `run()` wrapper handles the repetitive boilerplate of execution, logging, and error checking so your deployment logic stays clean.
 
-```mermaid
-flowchart TD
-    A([Start Command]) --> B[Log: → command string]
-    B --> C[subprocess.run]
-    C --> D{Return Code?}
-    D -->|0: Success| E[Log: Output]
-    D -->|Non-Zero| F{check=True?}
-    F -->|Yes| G[Log: ✗ Failed]
-    G --> H([sys.exit])
-    F -->|No| I[Return result to caller]
-    E --> I
-
-    style A fill:#1a202c,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style B fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style C fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style D fill:#4a5568,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style E fill:#2f855a,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style F fill:#4a5568,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style G fill:#c53030,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style H fill:#c53030,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style I fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-```
+<figure markdown>
+![The run() wrapper. It logs the command, then calls subprocess.run. Return code 0: success, log the output and return the result to the caller. Non-zero: if check=True, the default, log the failure and call sys.exit with the command's own return code; if check=False, return the result and let the caller decide.](../images/wrapping_bash/run_wrapper.svg){ width="900" }
+<figcaption>Failing loudly is the default; opting out is explicit.</figcaption>
+</figure>
 
 ---
 

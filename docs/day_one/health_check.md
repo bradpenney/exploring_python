@@ -52,26 +52,10 @@ This works for interactive use. In a deployment pipeline, it has problems:
 
 Here's what the Python version does at each step:
 
-```mermaid
-flowchart TD
-    A([Start polling]) --> B[Send HTTP GET]
-    B --> C{Response?}
-    C -->|HTTP 200| D([✓ Healthy — continue deploy])
-    C -->|HTTP 503| E[Print status, wait 5s]
-    C -->|Connection refused| E
-    C -->|Request timeout| E
-    E --> F{Elapsed ≥ timeout?}
-    F -->|No| B
-    F -->|Yes| G([✗ Did not recover — exit 1])
-
-    style A fill:#1a202c,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style B fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style C fill:#4a5568,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style D fill:#2f855a,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style E fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style F fill:#4a5568,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style G fill:#c53030,stroke:#cbd5e0,stroke-width:2px,color:#fff
-```
+<figure markdown>
+![The wait_for_health polling loop, with timeout=120 and interval=5. Send GET /health with a 3-second request timeout. HTTP 200: healthy, continue the deploy. HTTP 503, connection refused or a request timeout: print the status and wait 5 seconds, then check whether 120 seconds have elapsed. No: poll again. Yes: did not recover, exit 1.](../images/health_check/poll_loop.svg){ width="900" }
+<figcaption>Every outcome except success leads back to the same deadline check.</figcaption>
+</figure>
 
 ## The Python Version
 

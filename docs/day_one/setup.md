@@ -21,29 +21,10 @@ The goal of this guide is to get you into a "Clean Room" environment where you c
 
 A virtual environment acts as a protective layer between your automation scripts and your operating system.
 
-```mermaid
-flowchart TD
-    subgraph OS [Your Operating System]
-        A[System Python]
-        B[Critical OS Tools]
-        A --> B
-    end
-
-    subgraph VENV [Your Virtual Environment]
-        C([Your Script]) --> D[Local Python Binary]
-        D --> E[Local Libraries: requests, pyyaml]
-    end
-
-    OS -.->|Isolated| VENV
-
-    style OS fill:transparent,stroke:#cbd5e0,stroke-dasharray: 5 5,color:#fff
-    style VENV fill:transparent,stroke:#2f855a,stroke-width:2px,color:#fff
-    style A fill:#c53030,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style B fill:#1a202c,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style C fill:#1a202c,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style D fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style E fill:#2f855a,stroke:#cbd5e0,stroke-width:2px,color:#fff
-```
+<figure markdown>
+![Two isolated worlds. Your operating system has the system Python, which its critical tools, the package manager and system scripts, depend on: install into it and you can break the OS. Your virtual environment has your script, a local Python binary and local libraries such as requests and pyyaml: delete the folder and the system is untouched.](../images/setup/isolation.svg){ width="900" }
+<figcaption>Your libraries live in a folder you can delete; the system Python never sees them.</figcaption>
+</figure>
 
 ---
 

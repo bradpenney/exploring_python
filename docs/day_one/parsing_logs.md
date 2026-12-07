@@ -34,35 +34,12 @@ You need to understand the failure, not just find it. That's the gap between `gr
 
 ## The Concept: Finding vs. Understanding
 
-```mermaid
-flowchart TD
-    subgraph G [The grep Way: Finding]
-        G1([Log File]) --> G2[grep ERROR]
-        G2 --> G3([List of Lines])
-    end
+`grep` and Python start from the same log file and stop at very different places:
 
-    subgraph P [The Python Way: Understanding]
-        P1([Log File]) --> P2{Parse & Filter}
-        P2 --> P3[Count by Component]
-        P2 --> P4[Find Time Window]
-        P2 --> P5[Calculate Error Rate]
-        P3 & P4 & P5 --> P6([Actionable Summary])
-    end
-
-    style G1 fill:#1a202c,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style G2 fill:#c53030,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style G3 fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-
-    style P1 fill:#1a202c,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style P2 fill:#4a5568,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style P3 fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style P4 fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style P5 fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style P6 fill:#2f855a,stroke:#cbd5e0,stroke-width:2px,color:#fff
-
-    style G fill:transparent,stroke:#cbd5e0,stroke-dasharray: 5 5,color:#fff
-    style P fill:transparent,stroke:#cbd5e0,stroke-dasharray: 5 5,color:#fff
-```
+<figure markdown>
+![Two ways to read a log file. The grep way, finding: grep ERROR returns hundreds of matching lines and no answer. The Python way, understanding: parse and filter the file, then count errors by component, find the time window and calculate the error rate, and combine them into an actionable summary: which component, since when, how bad.](../images/parsing_logs/finding_vs_understanding.svg){ width="900" }
+<figcaption>Finding the lines is step one; the questions start after.</figcaption>
+</figure>
 
 ---
 

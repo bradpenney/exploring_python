@@ -48,30 +48,10 @@ Python parses the config into data, then compares the data.
 
 Python's comparison logic ignores formatting and key order, focusing only on the data structure and values.
 
-```mermaid
-flowchart TD
-    A([Load Configs]) --> B[json.load / yaml.safe_load]
-    B --> C{Compare Keys}
-    C -->|Key missing| D[Report MISSING]
-    C -->|Extra key| E[Report UNEXPECTED]
-    C -->|Keys match| F{Compare Values}
-    F -->|Dict vs Dict| G[Recurse into nested path]
-    F -->|Value mismatch| H[Report CHANGED]
-    F -->|Match| I[Next Key]
-    G --> C
-    I --> J([Match Complete])
-
-    style A fill:#1a202c,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style B fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style C fill:#4a5568,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style D fill:#c53030,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style E fill:#c53030,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style F fill:#4a5568,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style G fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style H fill:#c53030,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style I fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    style J fill:#2f855a,stroke:#cbd5e0,stroke-width:2px,color:#fff
-```
+<figure markdown>
+![Comparing expected.json and actual.json as trees, key by key. database.connection.host is "db-01" in both and matches. database.connection.timeout is 30 in expected and 5 in actual: CHANGED. feature_flags.new_checkout is true in expected and absent in actual: MISSING. Nested dicts recurse with a dotted path; formatting and key order never count. The three reports are MISSING, expected only; UNEXPECTED, actual only; and CHANGED, values differ.](../images/comparing_configs/structural_diff.svg){ width="900" }
+<figcaption>Two files can differ on every line and still match, or look alike and hide a missing key.</figcaption>
+</figure>
 
 ---
 
