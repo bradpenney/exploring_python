@@ -1,0 +1,6 @@
+[
+  {"cmd": "python count_errors.py /var/log/myapp/app.log"},
+  {"pause": 0.4},
+  {"output": "847 errors in 12,304 total lines\nError rate: 6.9%\n"},
+  {"pause": 2.5}
+]

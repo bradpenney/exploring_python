@@ -1,22 +1,24 @@
 ---
 date: "2026-07-30 13:00"
 title: "Efficiency: Professional Python for Platform Teams"
-description: "Professional-grade Python patterns for platform engineers — checking services in parallel, and the CLI, logging, and testing patterns your team can actually rely on."
+description: "Python patterns for platform automation at scale: checking a whole stack of services in parallel, and when threads, processes, or neither are the answer."
 ---
 
 # Efficiency: Professional-Grade Python
 
-Essentials patterns work when you're the only one running the script. Efficiency is where those patterns become something your whole team can rely on — parallel work instead of serial waits, and (as more articles land) proper CLI interfaces, structured logging, and tests that catch regressions before production does.
+Essentials patterns work when you're the only one running the script. Efficiency is where they hold up at scale and for a whole team, starting with parallel work instead of serial waits.
 
 ## Who This Is For
 
 Efficiency assumes you:
 
 - Write Python automation your team actually uses, not just one-off scripts
-- Are comfortable with Essentials-level Python and want production-grade patterns
-- Are ready for colleague-to-colleague tone — no hand-holding, full working context assumed
+- Are comfortable with Essentials-level Python and want patterns that hold up in production
+- Are ready for a colleague-to-colleague tone, with no hand-holding and full working context assumed
 
 ## What You'll Be Able to Do
+
+The tier so far answers one situation:
 
 | Situation | Article |
 |:----------|:--------|
@@ -24,12 +26,10 @@ Efficiency assumes you:
 
 ## The Articles
 
-1. **[Is This Whole Stack Healthy?](stack_health.md)** — checking services in parallel with `ThreadPoolExecutor`, why Python's GIL blocks a CPU-bound speedup, and when to reach for `multiprocessing` instead
+The tier currently has one article:
 
-More Efficiency topics — CLI tools with `click`, structured logging, and testing your automation — are still on the way.
+1. **[Is This Whole Stack Healthy?](stack_health.md)** — checking services in parallel with `ThreadPoolExecutor`, why Python's Global Interpreter Lock (GIL) blocks a CPU-bound speedup, and when separate processes win instead (with measured timings)
 
 ---
 
 Start with **[Is This Whole Stack Healthy?](stack_health.md)**.
-
-After Efficiency, the **Mastery** tier covers packaging for distribution, internal APIs with FastAPI, async operations, and the Kubernetes Python client. *(Coming soon)*
