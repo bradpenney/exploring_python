@@ -62,12 +62,7 @@ If `bash` is getting in your way, start with [Day One](day_one/overview.md).
 
 ## Part of the BradPenney.io Network
 
-This site is one of a family of technical learning sites, each covering its own layer:
-
-- [Exploring Linux](https://linux.bradpenney.io) — the terminal fluency this site assumes you already have
-- [Exploring Kubernetes](https://k8s.bradpenney.io) — the clusters, manifests, and `kubectl` commands these scripts automate
-- [Exploring Software Development Tools](https://tools.bradpenney.io) — the terminal tooling that pairs with a Python workflow
-- [Exploring Computer Science](https://cs.bradpenney.io) — the theory behind the data structures and algorithms you're already using
+--8<-- "snippets/network.md"
 
 ## Subscribe by RSS
 

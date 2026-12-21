@@ -1,0 +1,9 @@
+# This site's place in the bradpenney.io network. exploring-toolkit network build
+# turns it, with the toolkit's site registry, into snippets/network.md.
+id = "python"
+
+[reasons]  # why this site links each sibling on its track; others use the registry blurb
+linux = "the terminal fluency this site assumes you already have"
+kubernetes = "the clusters, manifests, and `kubectl` commands these scripts automate"
+tools = "the terminal tooling that pairs with a Python workflow"
+cs = "the theory behind the data structures and algorithms you're already using"
