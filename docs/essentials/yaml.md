@@ -15,7 +15,7 @@ description: "Read, modify, and generate Kubernetes manifests in Python with PyY
 
     <div class="grid cards" markdown>
 
-    -   :material-console: __Debugging With Nothing But a Terminal__ — step 10 of 20
+    -   :material-console: __Debugging With Nothing But a Terminal__ — step 10 of 19
 
         ---
 

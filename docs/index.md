@@ -52,7 +52,7 @@ The site is organized in tiers, each assuming the one before it:
 
 </div>
 
-## 🎯 Mastery *(Coming soon)*
+## 🎯 Mastery *(in progress)* { #mastery-coming-soon }
 
 Production Python for senior engineers. It will cover packaging tools for distribution, internal APIs, asynchronous operations, and the Kubernetes Python client.
 

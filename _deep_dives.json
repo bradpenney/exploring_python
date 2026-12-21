@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "day-one-task-scripts",
+    "title": "Day One Task Scripts",
+    "icon": ":material-language-python:",
+    "steps": [
+      {
+        "title": "Is It Still Up?",
+        "path": "day_one/health_check.md"
+      },
+      {
+        "title": "What Just Broke?",
+        "path": "day_one/parsing_logs.md"
+      },
+      {
+        "title": "Did the Config Change?",
+        "path": "day_one/comparing_configs.md"
+      },
+      {
+        "title": "Run This Everywhere",
+        "path": "day_one/run_everywhere.md"
+      },
+      {
+        "title": "My Bash Script Is Getting Out of Hand",
+        "path": "day_one/wrapping_bash.md"
+      }
+    ]
+  }
+]
