@@ -1,0 +1,181 @@
+{
+    "version": "https://jsonfeed.org/version/1.1",
+    "title": "Exploring Python",
+    "home_page_url": "https://python.bradpenney.io/",
+    "feed_url": "https://python.bradpenney.io/feed_json_updated.json",
+    "description": "Python automation for platform engineers and SREs \u2014 from first script to production-grade automation tools.",
+    "icon": "https://python.bradpenney.io/images/exploring_python.png",
+    "authors": [
+        {
+            "name": "Brad Penney"
+        }
+    ],
+    "language": "en",
+    "items": [
+        {
+            "id": "https://python.bradpenney.io/",
+            "url": "https://python.bradpenney.io/",
+            "title": "Home",
+            "content_html": "Python automation for platform engineers and SREs: task-first guides to health checks, log parsing, config comparison, fleet checks, and parallel work.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2025-06-04T10:14:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/day_one/comparing_configs/",
+            "url": "https://python.bradpenney.io/day_one/comparing_configs/",
+            "title": "Did the Config Change?",
+            "content_html": "Compare JSON and YAML configs as data, not text: catch drift after a deploy, check a live service against what you expect, and report exactly what changed.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-05-11T21:23:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/day_one/health_check/",
+            "url": "https://python.bradpenney.io/day_one/health_check/",
+            "title": "Is It Still Up?",
+            "content_html": "Write a Python health-check poller that distinguishes connection errors from HTTP errors, handles timeouts, and exits cleanly for use in deployment pipelines.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-05-11T21:23:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/day_one/overview/",
+            "url": "https://python.bradpenney.io/day_one/overview/",
+            "title": "Overview",
+            "content_html": "Python automation for platform engineers who know bash: setup, health checks, log parsing, config comparison, fleet checks, and safety rules.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-05-11T21:23:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/day_one/parsing_logs/",
+            "url": "https://python.bradpenney.io/day_one/parsing_logs/",
+            "title": "What Just Broke?",
+            "content_html": "Use Python to parse application log files \u2014 count errors by component, find when errors started, and understand failure patterns that grep alone can't surface.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-05-11T21:23:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/day_one/run_everywhere/",
+            "url": "https://python.bradpenney.io/day_one/run_everywhere/",
+            "title": "Run This Everywhere",
+            "content_html": "Run a check on every server in a fleet with Python and SSH: per-server results, timeouts that never hang, a pass/fail report, and parallel runs.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-05-11T21:23:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/day_one/safety_guide/",
+            "url": "https://python.bradpenney.io/day_one/safety_guide/",
+            "title": "The \"Don't Do This\" Guide",
+            "content_html": "Safety rules for Python automation: no hardcoded credentials, no shell injection, check every exit code, build dry-run first, never swallow exceptions.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-05-11T21:23:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/day_one/setup/",
+            "url": "https://python.bradpenney.io/day_one/setup/",
+            "title": "The Clean Setup",
+            "content_html": "Set up Python for automation without touching the system interpreter: a supported version, a virtual environment per project, and a REPL to test ideas.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-05-13T21:34:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/day_one/why_python/",
+            "url": "https://python.bradpenney.io/day_one/why_python/",
+            "title": "Why Python (Not Just Bash)",
+            "content_html": "A practical decision framework for platform engineers: when to stay in bash, when to switch to Python, and what the real differences look like in practice.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-05-11T21:23:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/day_one/wrapping_bash/",
+            "url": "https://python.bradpenney.io/day_one/wrapping_bash/",
+            "title": "My Bash Script Is Getting Out of Hand",
+            "content_html": "Move a sprawling bash deploy script to Python with subprocess: the same commands, plus real error handling, timeouts, logging, and readable control flow.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-05-11T21:23:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/efficiency/overview/",
+            "url": "https://python.bradpenney.io/efficiency/overview/",
+            "title": "Overview",
+            "content_html": "Python patterns for platform automation at scale: checking a whole stack of services in parallel, and when threads, processes, or neither are the answer.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-07-30T13:00:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/efficiency/stack_health/",
+            "url": "https://python.bradpenney.io/efficiency/stack_health/",
+            "title": "Is This Whole Stack Healthy?",
+            "content_html": "Check dozens of services at once with ThreadPoolExecutor, why Python's GIL blocks a CPU-bound speedup, and when to reach for multiprocessing instead.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-07-28T14:00:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/essentials/env_and_secrets/",
+            "url": "https://python.bradpenney.io/essentials/env_and_secrets/",
+            "title": "Environment Variables and Secrets",
+            "content_html": "Load API keys, passwords, and tokens in Python automation from the environment, .env files, and secret stores: validated at startup, never hardcoded or logged.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-05-11T21:23:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/essentials/overview/",
+            "url": "https://python.bradpenney.io/essentials/overview/",
+            "title": "Overview",
+            "content_html": "Core Python patterns for platform engineers past the first script: handling credentials safely and working with the YAML your team already has everywhere.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-07-30T13:00:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://python.bradpenney.io/essentials/yaml/",
+            "url": "https://python.bradpenney.io/essentials/yaml/",
+            "title": "Working with YAML",
+            "content_html": "Read, modify, and generate Kubernetes manifests in Python with PyYAML and ruamel.yaml: safe loading, multi-document files, comments, and the Norway problem.",
+            "image": null,
+            "date_modified": "2026-12-22T01:08:01-04:00",
+            "date_published": "2026-05-11T21:23:00-03:00",
+            "authors": [],
+            "tags": []
+        }
+    ]
+}
