@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>The wait_for_health polling loop, with timeout=120 and interval=5. Send GET /health with a 3-second request timeout. HTTP 200: healthy, continue the deploy. HTTP 503, connection refused or a request timeout: print the status and wait 5 seconds, then check whether 120 seconds have elapsed. No: poll again. Yes: did not recover, exit 1.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3748" stop-opacity="0.45"/><stop offset="1" stop-color="#1a202c" stop-opacity="0.15"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="430" rx="14" fill="url(#panel)" stroke="#4a5568" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#fbbf24" text-anchor="middle" font-weight="bold">wait_for_health(): poll until healthy, or until the deadline passes</text>
+<rect x="40" y="92" width="210" height="50" rx="10" fill="#4299e1" fill-opacity="0.15" stroke="#4299e1" stroke-width="2"/>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="145.0" y="114.0" font-size="12" fill="#4299e1" text-anchor="middle" font-weight="bold">timeout=120</text>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="145.0" y="132.0" font-size="12" fill="#4299e1" text-anchor="middle" font-weight="bold">interval=5</text>
+<line x1="252.0" y1="117.0" x2="306.0" y2="117.0" stroke="#4299e1" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="310" y="92" width="220" height="50" rx="10" fill="#38b2ac" fill-opacity="0.15" stroke="#38b2ac" stroke-width="2"/>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="420.0" y="114.0" font-size="12" fill="#38b2ac" text-anchor="middle" font-weight="bold">GET /health</text>
+<text x="420.0" y="132.0" font-size="10" fill="#a0aec0" text-anchor="middle" font-weight="normal" font-style="italic">3-second request timeout</text>
+<line x1="420.0" y1="144.0" x2="420.0" y2="176.0" stroke="#718096" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M420,176 L530,218 L420,260 L310,218 Z" fill="#553f12" stroke="#d69e2e" stroke-width="2"/>
+<text x="420.0" y="222.0" font-size="11" fill="#d69e2e" text-anchor="middle" font-weight="bold">Response?</text>
+<line x1="532.0" y1="218.0" x2="640.0" y2="218.0" stroke="#48bb78" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="586.0" y="208.0" font-size="11" fill="#48bb78" text-anchor="middle" font-weight="bold">HTTP 200</text>
+<circle cx="750" cy="218" r="60" fill="url(#glow)"/>
+<rect x="644" y="192" width="210" height="52" rx="10" fill="#48bb78" fill-opacity="0.18" stroke="#48bb78" stroke-width="2"/>
+<text x="749.0" y="214.0" font-size="13" fill="#48bb78" text-anchor="middle" font-weight="bold">✓ Healthy</text>
+<text x="749.0" y="232.0" font-size="10" fill="#a0aec0" text-anchor="middle" font-weight="normal" font-style="italic">continue the deploy</text>
+<line x1="420.0" y1="262.0" x2="420.0" y2="300.0" stroke="#d69e2e" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="436.0" y="286.0" font-size="10" fill="#d69e2e" text-anchor="start" font-weight="normal" font-style="italic">HTTP 503, connection refused, or request timeout</text>
+<rect x="300" y="304" width="240" height="44" rx="10" fill="#d69e2e" fill-opacity="0.12" stroke="#d69e2e" stroke-width="2"/>
+<text x="420.0" y="331.0" font-size="12" fill="#d69e2e" text-anchor="middle" font-weight="bold">print status, wait 5 s</text>
+<line x1="420.0" y1="350.0" x2="420.0" y2="370.0" stroke="#718096" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M420,374 L520,404 L420,434 L320,404 Z" fill="#3f305d" stroke="#9f7aea" stroke-width="2"/>
+<text x="420.0" y="408.0" font-size="11" fill="#9f7aea" text-anchor="middle" font-weight="bold">elapsed ≥ 120 s?</text>
+<path d="M320,404 C230,404 230,117 306,117" fill="none" stroke="#d69e2e" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="236.0" y="300.0" font-size="11" fill="#d69e2e" text-anchor="end" font-weight="bold">no: poll again</text>
+<line x1="522.0" y1="404.0" x2="640.0" y2="404.0" stroke="#fc8181" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="580.0" y="394.0" font-size="11" fill="#fc8181" text-anchor="middle" font-weight="bold">yes</text>
+<rect x="644" y="380" width="210" height="50" rx="10" fill="#fc8181" fill-opacity="0.15" stroke="#fc8181" stroke-width="2"/>
+<text x="749.0" y="401.0" font-size="13" fill="#fc8181" text-anchor="middle" font-weight="bold">✗ Did not recover</text>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="749.0" y="419.0" font-size="11" fill="#e6e6e6" text-anchor="middle" font-weight="normal">exit 1</text>
+</svg>
